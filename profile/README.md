@@ -51,8 +51,11 @@ The group develops open scientific software and computational frameworks for adv
 
 Current projects include:
 
-- **PME-toolkit** — Parametric Model Embedding for design-space dimensionality reduction  
-- research codes for **simulation-based optimization and surrogate modeling**
+- **[PME-toolkit](https://github.com/cnr-inm-mao/pme-toolkit)** — Parametric Model Embedding for design-space dimensionality reduction.
+- **[HullProd](https://github.com/cnr-inm-mao/hullprod)** — Geometry-based producibility screening for ship hull surfaces.
+- Research codes for **simulation-based optimization and surrogate modeling**.
+
+For further information, documentation, and scientific resources, visit our [Software page](https://cnr-inm-mao.github.io/software/).
 
 ---
 
